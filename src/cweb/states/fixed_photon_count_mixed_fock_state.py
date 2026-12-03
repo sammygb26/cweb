@@ -94,7 +94,6 @@ class FixedPhotonCountMixedFockState:
         """
         return self.fock_states.shape[-1]
 
-@functools.cache
 def get_complete_combinations(m : int, n : int) -> jnp.array:
     """
     Gets all indistribuishable (combinations) n photons in m modes.

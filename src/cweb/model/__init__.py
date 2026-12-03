@@ -11,3 +11,4 @@ from .mach_zender_interferometer import MachZenderInterferometer
 from .affine_layer import AffineLayer
 from .softmax import softmax
 from .cross_entropy import cross_entropy
+from .accuracy import accuracy
